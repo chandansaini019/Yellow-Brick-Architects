@@ -1,0 +1,37 @@
+# Yellow Brick Architects — Hostinger Apache Configuration
+RewriteEngine On
+
+# Force HTTPS when SSL is active
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Redirect legacy Google Sites /home URL to root
+RewriteRule ^home/?$ / [R=301,L]
+
+# Clean URLs: map /about-us -> about-us.html, /projects -> projects.html, etc.
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]
+
+# Protect non-public repo/analysis files if present
+<FilesMatch "^(site-data\.json|site-analysis\.md|vercel\.json|_redirects)$">
+  Require all denied
+</FilesMatch>
+
+# Cache static assets for fast loading
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/gif "access plus 30 days"
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+</IfModule>
+
+# Gzip compression
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json
+</IfModule>

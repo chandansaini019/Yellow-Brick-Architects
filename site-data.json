@@ -1,0 +1,169 @@
+{
+  "sourceUrl": "https://www.yellowbrickarchitects.com/home",
+  "platform": "Google Sites",
+  "brand": {
+    "name": "Yellow Brick Architects",
+    "copyright": "© 2026 by Yellow Brick Architects.",
+    "tagline": "Designing spaces. Building trust. Creating architecture that lasts.",
+    "visionBannerText": "ARCHITECTURE THAT REFLECTS YOUR VISION AND ELEVATES YOUR LIFESTYLE."
+  },
+  "navigation": [
+    { "label": "HOME", "slug": "/home" },
+    { "label": "ABOUT US", "slug": "/about-us" },
+    { "label": "OUR SERVICES", "slug": "/our-services" },
+    { "label": "PROJECTS", "slug": "/projects" },
+    { "label": "CONTACT", "slug": "/contact" }
+  ],
+  "ctaLinks": {
+    "floorPlanOrder": {
+      "label": "FLOOR PLAN DESIGN",
+      "url": "https://rzp.io/rzp/hvb4U5ix"
+    },
+    "elevationOrder": {
+      "label": "ELEVATION DESIGN",
+      "url": "https://rzp.io/rzp/oWedk1j"
+    },
+    "whatsappProject": {
+      "label": "Start Your Project Today",
+      "url": "https://wa.me/917983284081?text=Hello%20Yellow%20Brick%20Architects,%20I%20want%20to%20discuss%20my%20project."
+    },
+    "callPrimary": {
+      "label": "Call Us Now",
+      "display": "+91 79832 84081",
+      "raw": "+91 7983284081",
+      "href": "tel:+917983284081"
+    },
+    "callSecondary": {
+      "display": "+91 70175 67407",
+      "raw": "+91 7017567407",
+      "href": "tel:+917017567407"
+    }
+  },
+  "contact": {
+    "officeAddressHome": {
+      "cityLine": "Dehradun,",
+      "regionLine": "Uttarakhand, India 248005"
+    },
+    "officeAddressContactPage": {
+      "cityLine": "Mohkampur, Dehradun,",
+      "regionLine": "Uttarakhand, India 248005"
+    },
+    "phones": [
+      "+91 79832 84081",
+      "+91 70175 67407"
+    ]
+  },
+  "aboutUs": {
+    "heading": "ABOUT US",
+    "paragraphs": [
+      "Yellow Brick Architects is an architecture studio focused on creating modern, functional, and timeless spaces. We believe great architecture begins with thoughtful planning, where design meets purpose.",
+      "From residential homes to commercial projects, we deliver smart architectural solutions with attention to detail, efficient space planning, and contemporary design. Every project is crafted to reflect our client's vision while ensuring practicality, quality, and lasting value.",
+      "Designing spaces. Building trust. Creating architecture that lasts."
+    ]
+  },
+  "services": [
+    { "number": "01.", "title": "House Planning" },
+    { "number": "02.", "title": "House Elevation" },
+    { "number": "03.", "title": "Structure Design" },
+    { "number": "04.", "title": "Vastu Consultation" },
+    { "number": "05.", "title": "Interior Design" },
+    { "number": "06.", "title": "3D Visualization" },
+    { "number": "07.", "title": "Walkthrough Animation" },
+    { "number": "08.", "title": "Electrical & Plumbing" }
+  ],
+  "pages": [
+    {
+      "slug": "/home",
+      "title": "HOME",
+      "sections": [
+        "Hero banner with architectural elevation collage, centered Yellow Brick Architects logo overlay, and floating GIF accent",
+        "START YOUR ORDER heading + 2 Razorpay order buttons (FLOOR PLAN DESIGN, ELEVATION DESIGN)",
+        "Portfolio showcase row 1: 3 elevation renders (elevation-01, elevation-02, elevation-03-kothari-villa)",
+        "Portfolio showcase row 2: 3 elevation renders (elevation-04, elevation-05, elevation-06)",
+        "Floor plans showcase: 2 plans top row (floor-plan-01, floor-plan-02) + 1 centered bottom row (floor-plan-03)",
+        "Vision tagline banner (#D4C874): ARCHITECTURE THAT REFLECTS YOUR VISION AND ELEVATES YOUR LIFESTYLE. + animated buildings GIF",
+        "ABOUT US split section: animated bricks GIF on left + studio copy on right",
+        "OUR SERVICES section: #D4C874 banner + 8 numbered dark service cards (3 + 3 + 2 grid)",
+        "CONTACT US section: #D4C874 banner + 2 dark cards (Office Address, Call Us)",
+        "Footer CTA banner (#D4C874): READY TO BUILD YOUR DREAM SPACE? + phone numbers + smiley GIF + WhatsApp CTA + Call Us Now button",
+        "Copyright footer: © 2026 by Yellow Brick Architects."
+      ]
+    },
+    {
+      "slug": "/about-us",
+      "title": "ABOUT US",
+      "sections": [
+        "Subpage hero banner with animated ABOUT US title + glowing gold underline + blue bird GIF accent",
+        "ABOUT US split section: animated bricks GIF on left + studio copy on right",
+        "Copyright footer"
+      ]
+    },
+    {
+      "slug": "/our-services",
+      "title": "OUR SERVICES",
+      "sections": [
+        "Subpage hero banner with animated OUR SERVICES title + glowing gold underline + isometric cube GIF accent",
+        "OUR SERVICES heading + 8 numbered dark service cards (3 + 3 + 2 grid)",
+        "Copyright footer"
+      ]
+    },
+    {
+      "slug": "/projects",
+      "title": "PROJECTS",
+      "sections": [
+        "Subpage hero banner with animated PROJECTS title + glowing gold underline + worker GIF accent",
+        "Empty body section (placeholder for future project gallery)",
+        "Copyright footer"
+      ]
+    },
+    {
+      "slug": "/contact",
+      "title": "CONTACT",
+      "sections": [
+        "Subpage hero banner with animated CONTACT title + glowing gold underline + paper plane GIF accent",
+        "2 dark cards: Office Address (Mohkampur, Dehradun, Uttarakhand, India 248005) and Call Us (+91 79832 84081, +91 70175 67407)",
+        "Copyright footer"
+      ]
+    }
+  ],
+  "existingStyling": {
+    "googleSitesTheme": {
+      "backgroundPrimary": "#FFFFFF",
+      "backgroundWarmAlt": "#EFEEEA",
+      "accentGold": "#D4C874",
+      "textDark": "#212121",
+      "headerHeadingFont": "Roboto Condensed",
+      "bodyFont": "Open Sans"
+    },
+    "customEmbedWidgets": {
+      "cardBackground": "#1D1D1D / #252525",
+      "accentYellow": "#FFC400 / #FFC533 / #FFC107 / #FFD54F / #F4C430",
+      "fonts": ["Outfit", "Montserrat", "Poppins"]
+    }
+  },
+  "images": [
+    { "file": "assets/images/brand-icon.png", "role": "Brand favicon / icon", "dimensions": "2048x2048", "bytes": 192733 },
+    { "file": "assets/images/brand-logo-navbar.png", "role": "Navbar logo (white text + brick icon)", "dimensions": "2048x364", "bytes": 130603 },
+    { "file": "assets/images/brand-logo-hero-overlay.png", "role": "Home hero center logo overlay", "dimensions": "2048x796", "bytes": 1494017 },
+    { "file": "assets/images/hero-banner-home.jpg", "role": "Home hero background collage", "dimensions": "2048x610", "bytes": 195264 },
+    { "file": "assets/images/hero-banner-subpages.jpg", "role": "Subpage hero background collage", "dimensions": "2048x610", "bytes": 205544 },
+    { "file": "assets/images/elevation-01.jpg", "role": "Elevation portfolio 1", "dimensions": "1638x1810", "bytes": 608777 },
+    { "file": "assets/images/elevation-02.jpg", "role": "Elevation portfolio 2", "dimensions": "1431x1580", "bytes": 545203 },
+    { "file": "assets/images/elevation-03-kothari-villa.jpg", "role": "Elevation portfolio 3 (Kothari Villa)", "dimensions": "944x1042", "bytes": 229192 },
+    { "file": "assets/images/elevation-04.jpg", "role": "Elevation portfolio 4", "dimensions": "1613x2048", "bytes": 2251570 },
+    { "file": "assets/images/elevation-05.jpg", "role": "Elevation portfolio 5", "dimensions": "851x1080", "bytes": 192294 },
+    { "file": "assets/images/elevation-06.jpg", "role": "Elevation portfolio 6", "dimensions": "1638x2048", "bytes": 1970756 },
+    { "file": "assets/images/floor-plan-01.jpg", "role": "Floor plan sample 1", "dimensions": "2048x1329", "bytes": 447295 },
+    { "file": "assets/images/floor-plan-02.jpg", "role": "Floor plan sample 2", "dimensions": "2048x1329", "bytes": 391226 },
+    { "file": "assets/images/floor-plan-03.jpg", "role": "Floor plan sample 3", "dimensions": "2048x1329", "bytes": 454394 },
+    { "file": "assets/images/about-bricks-home.gif", "role": "Animated brick stack (Home About section)", "dimensions": "729x720", "bytes": 1121294 },
+    { "file": "assets/images/about-bricks-page.gif", "role": "Animated brick stack (About Us page)", "dimensions": "827x720", "bytes": 1266240 },
+    { "file": "assets/images/accent-hero-home.gif", "role": "Animated accent (Home hero)", "dimensions": "91x150", "bytes": 85204 },
+    { "file": "assets/images/accent-city-buildings.gif", "role": "Animated isometric buildings (Vision banner)", "dimensions": "121x120", "bytes": 577162 },
+    { "file": "assets/images/accent-footer-smiley.gif", "role": "Animated smiley (Footer CTA)", "dimensions": "111x150", "bytes": 160901 },
+    { "file": "assets/images/accent-hero-about.gif", "role": "Animated blue bird (About hero)", "dimensions": "150x147", "bytes": 362639 },
+    { "file": "assets/images/accent-hero-services.gif", "role": "Animated cube (Our Services hero)", "dimensions": "150x148", "bytes": 167192 },
+    { "file": "assets/images/accent-hero-projects.gif", "role": "Animated worker (Projects hero)", "dimensions": "141x96", "bytes": 456395 },
+    { "file": "assets/images/accent-hero-contact.gif", "role": "Animated paper plane (Contact hero)", "dimensions": "150x127", "bytes": 31185 }
+  ]
+}
